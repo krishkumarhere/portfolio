@@ -8,7 +8,7 @@ export default function ProjectsSection() {
       <div className="flex items-end justify-between mb-12">
         <div>
           <p className="text-xs font-semibold tracking-widest uppercase text-gray-400 mb-2">
-            Selected Work
+           
           </p>
           <h2 className="text-2xl font-medium text-black">Projects</h2>
         </div>

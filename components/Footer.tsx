@@ -26,7 +26,7 @@ export default function Footer() {
             </div>
           </div>
 
-          <p className="text-xs text-gray-400">© {year} Your Name. All rights reserved.</p>
+          <p className="text-xs text-gray-400">© {year} Krish Kumar. All rights reserved.</p>
         </div>
       </Container>
     </footer>

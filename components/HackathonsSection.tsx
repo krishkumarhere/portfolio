@@ -7,7 +7,7 @@ export default function HackathonsSection() {
     <section id="hackathons" className="py-16">
       <Container>
         <div className="mb-8">
-          <p className="text-xs font-semibold tracking-widest uppercase text-gray-400 mb-2">Experience</p>
+          <p className="text-xs font-semibold tracking-widest uppercase text-gray-400 mb-2"></p>
           <h2 className="text-2xl font-semibold">Hackathons</h2>
         </div>
 
