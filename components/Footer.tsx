@@ -8,7 +8,7 @@ export default function Footer() {
       <Container>
         <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
           <div className="w-full sm:w-1/2">
-            <div className="text-6xl font-semibold text-gray-100 select-none">Your Name</div>
+            <div className="text-6xl font-semibold text-gray-100 select-none">Krish Kumar</div>
           </div>
 
           <div className="w-full sm:w-1/2">
